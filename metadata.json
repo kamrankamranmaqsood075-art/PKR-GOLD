@@ -1,0 +1,6 @@
+{
+  "name": "PKRR GOLD",
+  "description": "Integrated VIP White & Gold rewards, plans, advertisements, deposits, withdrawals, referrals, and admin management platform with Urdu RTL and English LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
